@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Lovely-02 — Code, bloom, repeat.</title>
+  <desc id="desc">A midnight blue banner with pink orbital lines and a geometric blossom.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131722"/><stop offset="1" stop-color="#242039"/></linearGradient>
+    <linearGradient id="petal"><stop stop-color="#ffc5dc"/><stop offset="1" stop-color="#d987b4"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <circle cx="1020" cy="160" r="210" fill="none" stroke="#f2a9c6" stroke-opacity=".13"/>
+  <circle cx="1020" cy="160" r="155" fill="none" stroke="#f2a9c6" stroke-opacity=".2"/>
+  <path d="M64 64H100" stroke="#f2a9c6" stroke-width="3"/>
+  <text x="115" y="70" fill="#f2a9c6" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="4">A LITTLE CORNER OF GITHUB</text>
+  <text x="60" y="153" fill="#faf5fa" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="66" letter-spacing="-2">Lovely-02<tspan fill="#f2a9c6">.</tspan></text>
+  <text x="64" y="200" fill="#c1b9cd" font-family="Segoe UI,Arial,sans-serif" font-size="23">Code, bloom, repeat.</text>
+  <text x="64" y="265" fill="#a99fb9" font-family="Consolas,monospace" font-size="14" letter-spacing="2">BOTS / RUST / TYPESCRIPT / LITTLE IDEAS</text>
+  <g transform="translate(1000 157)" fill="url(#petal)">
+    <ellipse cy="-42" rx="26" ry="49"/><ellipse cy="-42" rx="26" ry="49" transform="rotate(72)"/><ellipse cy="-42" rx="26" ry="49" transform="rotate(144)"/><ellipse cy="-42" rx="26" ry="49" transform="rotate(216)"/><ellipse cy="-42" rx="26" ry="49" transform="rotate(288)"/>
+    <circle r="15" fill="#282137"/><circle r="5" fill="#fff1c8"/>
+  </g>
+  <g fill="#f2a9c6"><circle cx="865" cy="70" r="3"/><circle cx="1120" cy="260" r="4"/><path d="M842 238v16m-8-8h16" stroke="#f2a9c6" stroke-width="2"/></g>
+</svg>
